@@ -7,6 +7,8 @@ h1{font-size:28px;letter-spacing:.04em;margin:0 0 10px;color:#E31010}p{color:#cc
 <script>
 // Tell Ely right away (once every 10 minutes per phone): time, page, device.
 (function(){
+  // robots and Netlify's own update checks (headless browsers, update-preview addresses) never alert
+  if (/headless|bot|crawl|spider|lighthouse|preview|netlify/i.test(navigator.userAgent) || navigator.webdriver || /--/.test(location.hostname)) return;
   try { var last = +localStorage.getItem('zzBlk') || 0; if (Date.now() - last < 600000) return; localStorage.setItem('zzBlk', String(Date.now())); } catch(e) {}
   var when = new Date().toLocaleString('en-US', { timeZone: 'America/Chicago', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   var body = 'Someone tried to open the OLD Westmont app (zazzos-schedule-app) and was blocked.\n\nWhen: ' + when + '\nPage: ' + location.href + '\nDevice: ' + navigator.userAgent;
