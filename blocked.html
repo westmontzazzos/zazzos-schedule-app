@@ -12,6 +12,6 @@ h1{font-size:28px;letter-spacing:.04em;margin:0 0 10px;color:#E31010}p{color:#cc
   var body = 'Someone tried to open the OLD Westmont app (zazzos-schedule-app) and was blocked.\n\nWhen: ' + when + '\nPage: ' + location.href + '\nDevice: ' + navigator.userAgent;
   fetch('https://bkrgefddyculihfdhjwb.supabase.co/rest/v1/manager_messages', { method: 'POST',
     headers: { 'Content-Type': 'application/json', apikey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJrcmdlZmRkeWN1bGloZmRoandiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAzNzM0ODEsImV4cCI6MjA5NTk0OTQ4MX0.YhIsgS3IkRyTSeVG011EPqhZvX0UbR-tXcCLGoOSMEI', Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJrcmdlZmRkeWN1bGloZmRoandiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAzNzM0ODEsImV4cCI6MjA5NTk0OTQ4MX0.YhIsgS3IkRyTSeVG011EPqhZvX0UbR-tXcCLGoOSMEI', Prefer: 'return=minimal' },
-    body: JSON.stringify([{ thread_id: null, subject: 'ALERT: old Westmont app opened', from_user: 'System', to_user: 'Ely', body: body, action: 'sent', status: 'open', is_private: true, created_at: new Date().toISOString() }]) }).catch(function(){});
+    body: JSON.stringify([{ thread_id: null, subject: 'ALERT: old Westmont app opened', from_user: 'System', to_user: 'Ely', body: body, action: 'sent', status: 'open', created_at: new Date().toISOString() }]) }).catch(function(){});
 })();
 </script></body></html>
